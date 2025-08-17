@@ -1,4 +1,5 @@
 # User Feedback MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/mrexodia/user-feedback-mcp)](https://archestra.ai/mcp-catalog/mrexodia__user-feedback-mcp)
 
 Simple [MCP Server](https://modelcontextprotocol.io/introduction) to enable a human-in-the-loop workflow in tools like [Cline](https://cline.bot) and [Cursor](https://www.cursor.com). This is especially useful for developing desktop applications that require complex user interactions to test.
 
