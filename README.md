@@ -25,6 +25,10 @@ Hitting _Save Configuration_ creates a `.user-feedback.json` file in your projec
 
 This configuration will be loaded on startup and if `execute_automatically` is enabled your `command` will be instantly executed (you will not have to click _Run_ manually). For multi-step commands you should use something like [Task](https://taskfile.dev).
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/mrexodia-user-feedback-mcp).
+
 ## Installation (Cline)
 
 To install the MCP server in Cline, follow these steps (see screenshot):
